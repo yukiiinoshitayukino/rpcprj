@@ -1,2 +1,0 @@
-/usr/bin/ar qc libserialization_framework.a  CMakeFiles/serialization_framework.dir/user_serializers.cpp.o CMakeFiles/serialization_framework.dir/user.pb.cc.o
-/usr/bin/ranlib libserialization_framework.a

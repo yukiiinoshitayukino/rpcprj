@@ -1,2 +1,0 @@
-/usr/bin/ar qc librpc_framework.a  CMakeFiles/rpc_framework.dir/rpc_framework.cpp.o
-/usr/bin/ranlib librpc_framework.a

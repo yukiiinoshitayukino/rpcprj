@@ -1,2 +1,0 @@
-# Hashes of file build rules.
-8f613d4a13300d791440740f1b3f14b9 user.pb.h
