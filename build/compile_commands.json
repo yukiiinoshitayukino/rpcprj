@@ -1,0 +1,32 @@
+[
+{
+  "directory": "/home/yuki/rpc-prj/build",
+  "command": "/usr/bin/c++   -I/usr/include/jsoncpp -I/home/yuki/rpc-prj/build -I/home/yuki/rpc-prj/.  -g -O0 -Wall -Wextra   -std=gnu++17 -o CMakeFiles/rpc.dir/main.cpp.o -c /home/yuki/rpc-prj/main.cpp",
+  "file": "/home/yuki/rpc-prj/main.cpp"
+},
+{
+  "directory": "/home/yuki/rpc-prj/build",
+  "command": "/usr/bin/c++   -I/usr/include/jsoncpp -I/home/yuki/rpc-prj/build -I/home/yuki/rpc-prj/.  -g -O0 -Wall -Wextra   -std=gnu++17 -o CMakeFiles/rpc.dir/user_type_serializers.cpp.o -c /home/yuki/rpc-prj/user_type_serializers.cpp",
+  "file": "/home/yuki/rpc-prj/user_type_serializers.cpp"
+},
+{
+  "directory": "/home/yuki/rpc-prj/build",
+  "command": "/usr/bin/c++   -I/usr/include/jsoncpp -I/home/yuki/rpc-prj/.  -g -O0 -Wall -Wextra   -Wall -Wextra -std=gnu++17 -o CMakeFiles/rpc_framework.dir/rpc_framework.cpp.o -c /home/yuki/rpc-prj/rpc_framework.cpp",
+  "file": "/home/yuki/rpc-prj/rpc_framework.cpp"
+},
+{
+  "directory": "/home/yuki/rpc-prj/build",
+  "command": "/usr/bin/c++   -I/usr/include/jsoncpp -I/home/yuki/rpc-prj/.  -g -O0 -Wall -Wextra   -Wall -Wextra -std=gnu++17 -o CMakeFiles/network.dir/network.cpp.o -c /home/yuki/rpc-prj/network.cpp",
+  "file": "/home/yuki/rpc-prj/network.cpp"
+},
+{
+  "directory": "/home/yuki/rpc-prj/build",
+  "command": "/usr/bin/c++  -DHAVE_JSONCPP -I/usr/include/jsoncpp -I/home/yuki/rpc-prj/build -I/home/yuki/rpc-prj/.  -g -O0 -Wall -Wextra   -Wall -Wextra -std=gnu++17 -o CMakeFiles/serialization_framework.dir/user_serializers.cpp.o -c /home/yuki/rpc-prj/user_serializers.cpp",
+  "file": "/home/yuki/rpc-prj/user_serializers.cpp"
+},
+{
+  "directory": "/home/yuki/rpc-prj/build",
+  "command": "/usr/bin/c++  -DHAVE_JSONCPP -I/usr/include/jsoncpp -I/home/yuki/rpc-prj/build -I/home/yuki/rpc-prj/.  -g -O0 -Wall -Wextra   -Wall -Wextra -std=gnu++17 -o CMakeFiles/serialization_framework.dir/user.pb.cc.o -c /home/yuki/rpc-prj/build/user.pb.cc",
+  "file": "/home/yuki/rpc-prj/build/user.pb.cc"
+}
+]

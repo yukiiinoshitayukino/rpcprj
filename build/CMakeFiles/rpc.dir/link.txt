@@ -1,0 +1,1 @@
+/usr/bin/c++  -g -O0 -Wall -Wextra   CMakeFiles/rpc.dir/main.cpp.o CMakeFiles/rpc.dir/user_type_serializers.cpp.o  -o rpc  librpc_framework.a libserialization_framework.a libnetwork.a /usr/lib/x86_64-linux-gnu/libprotobuf.so -lpthread -ljsoncpp 
